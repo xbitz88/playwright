@@ -4080,6 +4080,7 @@ subsystem, add a row to the Subsystems table. Then update this file:
 | `NE-147` | `page/page-event-network.spec.ts` | should close WebSocket when the page navigates |
 | `NE-148` | `library/unit/helper.spec.ts` | should truncate large resource timings without integer overflow |
 | `NE-149` | `page/page-network-response.spec.ts` | should finish when the page aborts a streaming response |
+| `NE-150` | `page/page-network-response.spec.ts` | should not split set-cookie headers at a comma inside the value |
 
 ### OO — OOPIF
 
@@ -4257,6 +4258,8 @@ subsystem, add a row to the Subsystems table. Then update this file:
 | `PO-031` | `library/popup.spec.ts` | should not throw when keyup closes popup |
 | `PO-032` | `library/popup.spec.ts` | should not throw when {Enter, Space} clicks a button that closes popup *(2 copies)* |
 | `PO-033` | `library/popup.spec.ts` | should throw when the first click of dblclick closes popup |
+| `PO-034` | `library/popup.spec.ts` | should not throw when keydown closes popup |
+| `PO-035` | `library/popup.spec.ts` | should throw when typing the first character closes popup |
 
 ### PR — Proxy
 
